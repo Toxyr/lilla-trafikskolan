@@ -1,0 +1,23 @@
+LILLA TRAFIKSKOLAN – INSTALLERBAR WEBBAPP
+
+VIKTIGT:
+Den här mappen är en PWA-webbapp. För att Android/Chrome ska kunna installera den måste filerna ligga på en HTTPS-webbplats (eller localhost).
+Att öppna index.html direkt från ZIP/telefonens filhanterare räcker inte för installation.
+
+INNEHÅLL:
+- index.html: spelet med 100 officiella svenska vägmärken
+- manifest.webmanifest: appnamn, ikon och startinställningar
+- service-worker.js: sparar appens grundfiler och skyltbilder som hämtas
+- icons/: appikoner
+
+INSTALLATION PÅ ANDROID:
+1. Publicera hela innehållet i den här mappen på en HTTPS-webbplats. Exempel: GitHub Pages.
+2. Öppna webbplatsens adress i Google Chrome på telefonen.
+3. Tryck på ⋮ och välj "Installera app" eller "Lägg till på startskärmen".
+4. Öppna Lilla Trafikskolan från appikonen.
+
+OFFLINE:
+Spelets grundfiler sparas vid installation/besök. Skyltbilder sparas efter att de har visats första gången. Besök skyltbiblioteket medan du har internet om du vill förbereda fler bilder för offlinebruk.
+Svensk uppläsning använder telefonens talsyntes och kan kräva att en svensk röst finns installerad.
+
+Det här paketet är redo att publiceras, men är inte en APK-fil och kan inte installeras genom att bara öppna ZIP-filen.
